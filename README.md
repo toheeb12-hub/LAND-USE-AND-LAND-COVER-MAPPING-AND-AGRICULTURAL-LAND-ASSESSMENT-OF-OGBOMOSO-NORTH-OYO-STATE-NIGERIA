@@ -29,7 +29,7 @@ The project provides a comparative visual representation of the spatial distribu
 | Component | Description |
 |---|---|
 | Satellite imagery | USGS EarthExplorer |
-| GIS software | ArcGIS |
+| GIS software | ArcGIS version 10.7.1|
 | Study area | Ogbomoso North, Oyo State |
 | Mapping year | 2025 |
 | Classification methods | Supervised and Unsupervised Classification |
