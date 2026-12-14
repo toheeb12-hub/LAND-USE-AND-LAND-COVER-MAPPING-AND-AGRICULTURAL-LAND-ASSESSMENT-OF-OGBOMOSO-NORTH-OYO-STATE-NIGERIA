@@ -4,7 +4,7 @@
 **Institution:** Ladoke Akintola University of Technology (LAUTECH), Ogbomoso, Nigeria  
 **Study Area:** Ogbomoso North, Oyo State, Nigeria  
 **Year:** 2025  
-**Software:** ArcGIS  
+**Software:** ArcGIS version 10.7.1 
 **Satellite Data Source:** [USGS EarthExplorer](https://earthexplorer.usgs.gov/)
 
 ---
@@ -109,17 +109,9 @@ The project demonstrates how remote sensing and GIS can be applied to land cover
 - Supervised Image Classification
 - Unsupervised Image Classification
 - Land Use and Land Cover Mapping
-- ArcGIS
+- ArcGIS version 10.7.1
 - Thematic Cartography
 - Geospatial Data Processing and Management
-
-## 10. PROJECT INFORMATION
-
-**Project Title:** Land Use and Land Cover Classification of Ogbomoso North, Nigeria (2025)  
-**Author:** Adeyemo Toheeb Omotoyosi  
-**Institution:** LAUTECH, Ogbomoso, Nigeria  
-**Software:** ArcGIS  
-**Data Source:** USGS EarthExplorer
 
 ---
 
