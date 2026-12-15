@@ -1,4 +1,4 @@
-# LAND-USE-AND-LAND-COVER-MAPPING-AND-AGRICULTURAL-LAND-ASSESSMENT-OF-OGBOMOSO-NORTH-OYO-STATE-NIGERIA
+# LAND USE AND-LAND COVER MAPPING AND AGRICULTURAL LAND ASSESSMENT OF OGBOMOSO NORTH OYO STATE NIGERIA
 
 **Author:** Adeyemo Toheeb Omotoyosi  
 **Institution:** Ladoke Akintola University of Technology (LAUTECH), Ogbomoso, Nigeria  
@@ -74,13 +74,15 @@ The classification outputs were prepared as thematic maps illustrating the spati
 
 The supervised classification map illustrates the spatial distribution of water bodies, vegetation, built-up areas, agriculture and bare land/range land across Ogbomoso North.
 
-![Supervised Classification Map](maps/Ogbomoso_North_2025_Supervised_Classification.png)
+<img width="9919" height="7019" alt="new class122" src="https://github.com/user-attachments/assets/c23ee362-b06b-4efa-a85b-35fd2c64c58b" />
+
 
 ### 6.2 Unsupervised Classification
 
 The unsupervised classification map presents an alternative representation of the land cover distribution derived from the spectral grouping of satellite image pixels.
 
-![Unsupervised Classification Map](maps/Ogbomoso_North_2025_Unsupervised_Classification.png)
+<img width="9919" height="7019" alt="new class121" src="https://github.com/user-attachments/assets/dc33cffd-6ef4-4af0-8ffe-e4d5e1331783" />
+
 
 ## 7. COMPARATIVE ANALYSIS
 
@@ -112,7 +114,3 @@ The project demonstrates how remote sensing and GIS can be applied to land cover
 - ArcGIS version 10.7.1
 - Thematic Cartography
 - Geospatial Data Processing and Management
-
----
-
-*This project forms part of my GIS and Remote Sensing portfolio, showcasing the application of geospatial technologies in land cover classification and spatial analysis.*
